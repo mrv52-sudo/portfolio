@@ -15,5 +15,3 @@ In this MAE 2210 project, I analyzed the conversion of an automobile air-conditi
 > filler, here to show what a finished page looks like.
 
 📄 [Download my full solution (PDF)]({{ "/assets/Files/R1234yf-solution.pdf" | relative_url }})
-
-<iframe src="{{ '/assets/Files/R1234yf-solution.pdf' | relative_url }}" width="100%" height="900px" style="border: 1px solid #ccc;"></iframe>
