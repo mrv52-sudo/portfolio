@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am studying Mechanical Engineering, and enjoy working on physical systems. As a sophomore at Cornell University, I am seeking an internship or research position in hands-on hardware, design, or manufacturing. After a technical product management internship at CoreWeave, I'm eager to apply my engineering background.
